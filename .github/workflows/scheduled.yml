@@ -13,8 +13,8 @@ on:
     # ║    '0 0 * * *'   = Midnight UTC daily                         ║
     # ║                                                                ║
     # ║  Use https://time.is/UTC to find your local time in UTC       ║
-    # ╚═══════════════════════════════════════════════════════════════╝
-    - cron: '10 17 * * *'
+    # ╚═════════════════════════════════════════════════════════════╝
+    - cron: '57 18 * * *'
 
   # This adds a "Run workflow" button so you can test manually
   workflow_dispatch:

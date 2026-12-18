@@ -1,16 +1,14 @@
+import os
 import requests
 from twilio.rest import Client
 from twilio.base.exceptions import TwilioRestException
 
-TWILIO_ACC_SID = "ACef20a0410d413bd223c451ba5f663539"
-TWILIO_ACC_AUTH_TKN = "2c764b5eca6484c8a68e3fe44da5219d"
+
+TWILIO_ACC_SID = os.environ.get("TWILIO_ACC_SID")
+TWILIO_ACC_AUTH_TKN = os.environ.get("TWILIO_AUTH_TKN")
+API_KEY = os.environ.get("WEATHER_API_KEY")
 
 
-API_KEY = "9c9c7272a8ce1cd06abcebe7ad29b521"
-
-
-api_key = "SKa3de3049342d817425f9894c5fbece9d"
-api_secret = "kdrXTwB7Dh8LRwqrE9l4I42McJOfSJGj"
 account_sid = TWILIO_ACC_SID
 client = Client(TWILIO_ACC_SID, TWILIO_ACC_AUTH_TKN)
 
